@@ -78,3 +78,8 @@ desktop profile. Backups include the vault and that profile. The streaming serve
 
 Obsidian Sync, the plugin store and community themes need outbound internet access
 from the server.
+
+## License
+
+This packaging is AGPL-3.0. Obsidian itself is proprietary software distributed by
+Dynalist Inc.; this package only downloads the official upstream release.

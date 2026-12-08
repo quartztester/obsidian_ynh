@@ -81,3 +81,9 @@ l'installe, suit la version de `scripts/_common.sh`, et le retire à la désinst
 
 Obsidian Sync, la boutique de greffons et les thèmes communautaires nécessitent un
 accès internet sortant depuis le serveur.
+
+## Licence
+
+Ce paquetage est sous AGPL-3.0. Obsidian lui-même est un logiciel propriétaire
+distribué par Dynalist Inc. ; ce paquetage ne fait que télécharger la version
+officielle en amont.

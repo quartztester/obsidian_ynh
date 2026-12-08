@@ -8,7 +8,7 @@ source _common.sh
 source /usr/share/yunohost/helpers
 
 #=================================================
-# RETIRE THE noVNC UNIT OF THE 1.x PACKAGE
+# RETIRE THE NOVNC UNIT OF THE 1.X PACKAGE
 #=================================================
 
 # ynh1 streamed through websockify on a second unit; selkies serves the stream on the app port.
